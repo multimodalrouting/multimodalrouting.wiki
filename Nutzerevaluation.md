@@ -3,4 +3,10 @@
 ### Ich finde die Anwendung insgesamt Bedienbar
 
 * [ ] ja
-* [ ] nein
+* [ ] nein 
+
+
+### Welche Informationen sind für mich relevant?
+
+* [ ] Aufzug
+* [ ] Rampe
