@@ -10,3 +10,17 @@
 
 * [ ] Aufzug
 * [ ] Rampe
+* [ ] Topographie (Weghindernisse)
+* [ ] 
+* [ ] 
+* [ ] _____________________________________ 
+
+### Unter welchen Umständen nehme ich eine Alternativroute in Kauf?
+
+* [ ]
+* [ ] 
+
+### Welche Informationen sind für mich relevant?
+
+* [ ] Aufzug
+* [ ] Rampe
