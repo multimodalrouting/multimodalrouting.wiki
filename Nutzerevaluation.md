@@ -1,11 +1,11 @@
-# Fragebogen an Betnutzer
+# Fragebogen an Benutzer
 
 ### Welche Informationen sind für mich relevant?
 
 * [ ] Aufzug
 * [ ] Rampe
 * [ ] Topographie (Weghindernisse)
-* [ ] 
+* [ ] zugängliche Fahrzeuge 
 * [ ] 
 * [ ] _____________________________________ 
 
