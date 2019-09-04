@@ -30,7 +30,7 @@
 
 
 
-### Ich finde die Anwendung insgesamt Bedienbar
+### Ich finde die Anwendung insgesamt bedienbar
 
 * [ ] ja
 * [ ] nein 
