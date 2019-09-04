@@ -1,10 +1,4 @@
-# Fragebogen an Betanutzer
-
-### Ich finde die Anwendung insgesamt Bedienbar
-
-* [ ] ja
-* [ ] nein 
-
+# Fragebogen an Betnutzer
 
 ### Welche Informationen sind für mich relevant?
 
@@ -15,12 +9,28 @@
 * [ ] 
 * [ ] _____________________________________ 
 
+
 ### Unter welchen Umständen nehme ich eine Alternativroute in Kauf?
 
-* [ ]
+* [ ] unüberwindbare Hindernisse
+* [ ] keine verfügbaren Hilfen
+* [ ] akzeptabler Mehraufwand    
 * [ ] 
+* [ ] _____________________________________ 
 
-### Welche Informationen sind für mich relevant?
 
-* [ ] Aufzug
-* [ ] Rampe
+### Welche RoutingInformatiosTool nutze ich?
+
+* [ ] GoogleMaps
+* [ ] OpenStreetMap
+* [ ] WheelMap
+* [ ] DB Navigator 
+* [ ] Apps lokaler Verkehrsgesellschaften 
+* [ ] _____________________________________ 
+
+
+
+### Ich finde die Anwendung insgesamt Bedienbar
+
+* [ ] ja
+* [ ] nein 
