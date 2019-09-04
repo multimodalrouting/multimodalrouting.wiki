@@ -6,7 +6,7 @@
 * [ ] Rampe
 * [ ] Topographie (Weghindernisse)
 * [ ] zugängliche Fahrzeuge 
-* [ ] 
+* [ ] Bahnsteigkannte (Rampe vorhanden)?
 * [ ] _____________________________________ 
 
 
