@@ -1,0 +1,15 @@
+Routing Engine                                                    | Sprache | NoGo-points | Profile | Elevation | API
+----------------------------------------------------------------- | ------- | ----------- | ------- | --------- | -
+[Openrouteservice](https://github.com/GIScience/openrouteservice) | Java    |             |         |           |
+[Graphhopper](https://github.com/graphhopper/graphhopper)         | Java    |             |         |           | 
+[BRouter](https://github.com/abrensch/brouter)                    | Java    | Ja          |         |           |
+[OpentripPlaner](https://github.com/opentripplanner)              | Java    |             |         |           |
+[Valhalla](https://github.com/valhalla/valhalla)                  | C++     |             |         |           |
+[OSRM](https://github.com/Project-OSRM/osrm-backend)              | C++     |             |         |           |
+[pgRouting](https://github.com/pgRouting/pgrouting)               | C++     |             |         |           |
+
+#### Legende
+* `NoGo-points`: Können Punkte gesetzt gesetzt werden, die in einem gegebenen Umkreis umgangen werden sollen?
+* `Profile`: Format in dem Routingprofile konfiguriert und übergeben werden. Sind diese flexibel anpassbar?
+* `Elevation`: Wie flexibel kann die Kostenfunktion in Abhängigkeit von der Steigung berechnet werden?
+* `API`: Welche Api besteht um Routen von einer anderen Anwendung aus abzufragen?
