@@ -1,7 +1,7 @@
 Routing Engine                                                    | Sprache | NoGo-points | Profile | Elevation | API
 ----------------------------------------------------------------- | ------- | ----------- | ------- | --------- | -
-[Openrouteservice](https://github.com/GIScience/openrouteservice) | Java    |             |         |           |
-[Graphhopper](https://github.com/graphhopper/graphhopper)         | Java    |             |         |           | 
+[Openrouteservice](https://github.com/GIScience/openrouteservice) | Java    |             |         | Ja        |
+[Graphhopper](https://github.com/graphhopper/graphhopper)         | Java    |             |         | Ja          | 
 [BRouter](https://github.com/abrensch/brouter)                    | Java    | Ja          |         |           |
 [OpentripPlaner](https://github.com/opentripplanner)              | Java    |             |         |           |
 [Valhalla](https://github.com/valhalla/valhalla)                  | C++     |             |         |           |
