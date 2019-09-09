@@ -3,7 +3,7 @@ Routing Engine                                                    | Sprache | No
 [Openrouteservice](https://github.com/GIScience/openrouteservice) | Java    |             |         | Ja        |
 [Graphhopper](https://github.com/graphhopper/graphhopper)         | Java    |             |         | Ja          | 
 [BRouter](https://github.com/abrensch/brouter)                    | Java    | Ja          | [wiki](https://github.com/poutnikl/Brouter-profiles/wiki) | Ja          | [src](https://github.com/abrensch/brouter/blob/master/brouter-server/src/main/java/btools/server/request/ServerHandler.java)
-[OpentripPlaner](https://github.com/opentripplanner)              | Java    |             |         |           |
+[OpentripPlaner](https://github.com/opentripplanner)              | Java    |             |         |           | REST [doc](http://dev.opentripplanner.org/apidoc/1.4.0/)
 [Valhalla](https://github.com/valhalla/valhalla)                  | C++     |             |         |           |
 [OSRM](https://github.com/Project-OSRM/osrm-backend)              | C++     |             |         |           |
 [pgRouting](https://github.com/pgRouting/pgrouting)               | C++     |             |         |           |
