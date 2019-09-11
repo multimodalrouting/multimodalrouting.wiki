@@ -1,7 +1,7 @@
 Routing Engine                                                    | Sprache | Profile | API | Elevation | NoGo-points
 ----------------------------------------------------------------- | ------- | ------- | --- | --------- | -
 [Openrouteservice](https://github.com/GIScience/openrouteservice) | Java    |         |     | Ja        |
-[Graphhopper](https://github.com/graphhopper/graphhopper)         | Java    |         | REST [doc](https://docs.graphhopper.com/) + [java](https://github.com/graphhopper/graphhopper/blob/master/docs/core/low-level-api.md)   | [optional](https://github.com/graphhopper/graphhopper/blob/master/docs/core/elevation.md)        |
+[Graphhopper](https://github.com/graphhopper/graphhopper)         | Java    |         | REST [doc](https://docs.graphhopper.com/) + [java](https://github.com/graphhopper/graphhopper/blob/master/docs/core/low-level-api.md)   | [optional](https://github.com/graphhopper/graphhopper/blob/master/docs/core/elevation.md)        | [implement via querygraph?](https://github.com/graphhopper/graphhopper/blob/master/docs/core/technical.md#42-querygraph)
 [BRouter](https://github.com/abrensch/brouter)                    | Java    | [wiki](https://github.com/poutnikl/Brouter-profiles/wiki) | [src](https://github.com/abrensch/brouter/blob/master/brouter-server/src/main/java/btools/server/request/ServerHandler.java) | Ja          | Ja
 [OpentripPlaner](https://github.com/opentripplanner)              | Java    |         | REST [doc](http://dev.opentripplanner.org/apidoc/1.4.0/) |           | 
 [Valhalla](https://github.com/valhalla/valhalla)                  | C++     |         |    |           |
