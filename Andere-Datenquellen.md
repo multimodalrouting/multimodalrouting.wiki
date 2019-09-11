@@ -10,6 +10,7 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 
 * [Nominatim](https://github.com/openstreetmap/Nominatim)
 * [Pelias](https://github.com/pelias/pelias)
+* [Photon](https://github.com/komoot/photon)
 
 ### POI service
 
