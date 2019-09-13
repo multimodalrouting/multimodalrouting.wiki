@@ -16,6 +16,7 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 
 ## Arbitrary OSM-Details
 
+* [Sophox](https://sophox.org/)
 * [Overpass](https://wiki.openstreetmap.org/wiki/Overpass_turbo)
 
 ## GPX
