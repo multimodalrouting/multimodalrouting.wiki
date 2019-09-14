@@ -14,9 +14,12 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 
 * [OpenPOIservice](https://github.com/GIScience/openpoiservice)
 
-## Arbitrary OSM-Details
+## Query arbitrary OSM-Details
 
-* [Sophox](https://sophox.org/)
+* GeoSPARQL 
+  * [LinkedGeoData.org](http://linkedgeodata.org)
+  * [LOSM](https://github.com/sisinflab/losm)
+* [Sophox SPARQL](https://sophox.org/)
 * [Overpass](Overpass)
 
 ## GPX
