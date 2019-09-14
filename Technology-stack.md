@@ -8,6 +8,7 @@ Nice-to-have: Mobile App (Android)
 * **Cordova**
 * **Framework7**
 * **Re-frame**
+* **[shadow-cljs](http://shadow-cljs.org/)**
 * _cljs-styled-components_
 
 # Libs
@@ -21,6 +22,13 @@ Nice-to-have: Mobile App (Android)
 
 ## Backend
 
-### [Routing Engine](Vergleich-Routingengines)
+### Main Routing Engine
 
-* **Graphhopper**
+* [Extend **Graphhopper**](Vergleich-Routingengines)
+  * no-go-points
+  * more flexible routing profiles
+
+### Overlay Graph
+
+* [GeoSPARQL Fuseki](https://jena.apache.org/documentation/geosparql/geosparql-fuseki)
+* [yesparql](https://github.com/joelkuiper/yesparql)
