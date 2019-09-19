@@ -22,6 +22,7 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
   * [LOSM](https://github.com/sisinflab/losm)
 * [Sophox SPARQL](https://sophox.org/)
 * [Overpass](Overpass)
+* [Postgres + PostGIS](Postgres)
 
 ## GPX
 
