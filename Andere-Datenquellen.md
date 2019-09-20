@@ -28,3 +28,4 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 ## GPX
 
 * [Planet.gpx](https://wiki.openstreetmap.org/wiki/Planet.gpx)
+* [GPX to GeoJSON](https://github.com/samfoo/mercatora)
