@@ -23,6 +23,7 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 * [Sophox SPARQL](https://sophox.org/)
 * [Overpass](Overpass)
 * [Postgres + PostGIS](Postgres)
+* [osm-lib -> geojson](https://github.com/diogok/osm-lib)
 
 ## GPX
 
