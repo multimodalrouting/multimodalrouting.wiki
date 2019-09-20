@@ -27,11 +27,22 @@ https://wiki.openstreetmap.org/wiki/PostGIS/Installation
 
 # Import of OSM data
 
+## Imposm3
+
+[shell.nix](https://github.com/omniscale/imposm3/pull/207)
+
 https://imposm.org/docs/imposm3/latest/tutorial.html#preparation
 
-## mapping
+### mapping
 
 Only import a subset of the dataset:
 
  https://imposm.org/docs/imposm3/latest/mapping.html#tags
 
+## Osmosis
+
+[Installation](https://wiki.openstreetmap.org/wiki/Osmosis/Installation#Building_from_source)
+
+```sh
+bzcat sachsen-latest.osm.bz2 | package/bin/osmosis --rx /dev/stdin --write-pgsql host=127.0.0.1 database=osm user=osm password=osm 
+```
