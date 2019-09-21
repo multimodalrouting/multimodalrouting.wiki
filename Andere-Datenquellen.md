@@ -6,6 +6,7 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 
 ## Geocoding
 
+* [Juno Reverse Geocoder](https://github.com/gojuno/jrg)
 * [GraphHopper Geocoder Converter](https://github.com/graphhopper/geocoder-converter)
 * [Nominatim](https://github.com/openstreetmap/Nominatim)
 * [Pelias](https://github.com/pelias/pelias)
