@@ -4,6 +4,10 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 
 * [Accessibility.cloud](https://www.accessibility.cloud/)
 
+## Search and Filter
+
+* [demo of various search combinations](https://github.com/lonvia/pick-a-peak-examples) coming from the presentation [Customizing search for special interest maps](https://2019.stateofthemap.org/sessions/PJE8GK/)
+
 ## Geocoding
 
 * [Juno Reverse Geocoder](https://github.com/gojuno/jrg)
