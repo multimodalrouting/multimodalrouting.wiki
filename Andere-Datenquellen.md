@@ -29,6 +29,7 @@ Diese Seite listet weitere Datenquellen, neben [OSM](Vergleich-Routingengines) u
 * [Overpass](Overpass)
 * [Postgres + PostGIS](Postgres)
 * [osm-lib -> geojson](https://github.com/diogok/osm-lib)
+* [routable-tiles-ontology](https://github.com/openplannerteam/routable-tiles-ontology)
 
 ## GPX
 
