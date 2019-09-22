@@ -46,3 +46,5 @@ Only import a subset of the dataset:
 ```sh
 bzcat sachsen-latest.osm.bz2 | package/bin/osmosis --rx /dev/stdin --write-pgsql host=127.0.0.1 database=osm user=osm password=osm 
 ```
+
+# [Spatial Indexing for OSM in PostGIS](http://slides.com/fxku/sotm19)
