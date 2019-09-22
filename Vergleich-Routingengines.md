@@ -9,10 +9,13 @@ Routing Engine                                                    | Sprache | Pr
 [pgRouting](https://github.com/pgRouting/pgrouting)               | C++     |         |    |           |
 [AccessMap](https://github.com/AccessMap/accessmap) [Unweaver](https://github.com/nbolten/unweaver) | Python  | JSON [networkx](https://github.com/networkx/networkx)       | HTTP (undokumentiert) | Ja |
 
-[Planner.js](https://planner.js.org/)
-
 #### Legende
 * `Profile`: Format in dem Routingprofile konfiguriert und übergeben werden. Sind diese flexibel anpassbar?
 * `API`: Welche Api besteht um Routen von einer anderen Anwendung aus abzufragen?
 * `Elevation`: Wie flexibel kann die Kostenfunktion in Abhängigkeit von der Steigung berechnet werden?
 * `NoGo-points`: Können Punkte gesetzt gesetzt werden, die in einem gegebenen Umkreis umgangen werden sollen?
+
+## JS Routing
+
+[Planner.js](https://planner.js.org/)
+[geojson-path-finder](https://github.com/perliedman/geojson-path-finder)
